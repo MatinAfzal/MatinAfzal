@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="http://www.coffeete.ir/MatinAfzal">
-    <img src="http://www.coffeete.ir/images/buttons/lemonchiffon.png" width="260" alt="Buy me a coffee" />
-  </a>
 </p>
 
 <p align="center">
